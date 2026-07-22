@@ -14,7 +14,7 @@ body{
     color:#fff;
 }
 
-/* Navbar */
+/* Navbar 
 header{
     position:fixed;
     top:0;
@@ -23,6 +23,21 @@ header{
     padding:18px 8%;
     z-index:1000;
 }
+*/
+
+
+
+ header{
+
+   top: 0;
+    width: 100%;
+    background: #111827;
+    padding: 18px 0%;
+    z-index: 1000;
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+ }
 
 .navbar{
     display:flex;
@@ -53,10 +68,7 @@ header{
 }
 
 /* Sections */
-section{
-    min-height:100vh;
-    padding:120px 8% 60px;
-}
+
 
 /* Home */
 .home{
@@ -66,8 +78,22 @@ section{
     gap:50px;
 }
 
+/*
 .home-content{
     flex:1;
+}
+*/
+
+.contanier.firstsection {
+    margin-top: 40px;
+}
+
+.contanier-2 {
+    max-width: 860px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 40px;
+    margin-bottom: 40px;
 }
 
 .home-content h1{
@@ -92,8 +118,7 @@ section{
 .btn{
     display:inline-block;
     margin-top:25px;
-    margin-right:15px;
-    padding:12px 28px;
+    padding:12px 15px;
     background:#38bdf8;
     color:white;
     text-decoration:none;
@@ -105,17 +130,38 @@ section{
     background:#0284c7;
 }
 
+/*
 .home-image img{
     width:350px;
     border-radius:50%;
     border:5px solid #38bdf8;
 }
 
-/* Headings */
+*/
+.home-image img {
+    width: calc(100% - 50%);
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+}
+
+.home-image
+ {
+    display: flex;
+    justify-content: right;
+}
+
+/* Headings 
 h2{
     text-align:center;
     font-size:38px;
     margin-bottom:40px;
+    color:#38bdf8;
+}
+    */
+
+h2{
+    text-align:center;
+    font-size:38px;
     color:#38bdf8;
 }
 
@@ -199,4 +245,45 @@ h2{
 .home-content h1{
     font-size:36px;
 }
+.firstsection {
+    display: grid;
+    text-align: justify;
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px 10px;
+}
+
+.contanier{
+    display: grid !important;
+}   
+.home-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+.contanier.firstsection {
+     margin-top: 10px
+}
+.contanier-2{
+    padding: 0 10px;
+}
+
+header{
+    padding: 0 10px;
+}
+}
+
+/* Kashish   */
+
+.contanier {
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+}
+#certificates ul{
+    text-align: center;
+    list-style: none;
 }
